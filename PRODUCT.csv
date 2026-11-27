@@ -1,0 +1,35 @@
+Product_ID,Product_Name,Brand,Product_Price,Total_Qty,Product_Type
+P.247.4205702,"Ines Mesh Maxi Dress","AJE STUDIO",279.00,983,"Women Wear"
+P.349.2047001,"TH COURT SNEAKER","Tommy Hilfiger",179.00,1349,Shoe
+P.500.4289502,"Denim Baby Blue Cap",MOTHER,115.00,4893,Accessories
+P.510.7200520,"RAY-BAN META SKYLER",RAY-BAN,449.00,3787,Accessories
+P.B01.2001,"Mini Leather Tote",COACH,450.00,890,"Women Bags"
+P.B02.2002,"Canvas Shopper","COUNTRY ROAD",149.00,2100,"Women Bags"
+P.B03.2003,"Crossbody Suede Bag",FURLA,520.00,670,"Women Bags"
+P.B04.2004,"Evening Clutch Gold",MIMCO,199.00,1500,"Women Bags"
+P.C01.3001,"Hydra Glow Serum",CLARINS,120.00,3800,Cosmetics
+P.C02.3002,"Lip Colour Set","CHARLOTTE TILBURY",95.00,4200,Cosmetics
+P.C03.3003,"Foundation SPF30","ESTEE LAUDER",88.00,5100,Cosmetics
+P.C04.3004,"Eye Palette Nude","URBAN DECAY",79.00,3900,Cosmetics
+P.C05.3005,"Perfume Rose 50ml",LANCOME,185.00,2700,Cosmetics
+P.H01.4001,"Nespresso Vertuo Pop",NESPRESSO,199.00,2300,"Home Appliances"
+P.H02.4002,"Dyson V12 Detect",DYSON,999.00,520,"Home Appliances"
+P.H03.4003,"Air Fryer 5.5L",PHILIPS,249.00,1800,"Home Appliances"
+P.H04.4004,"Kettle Brushed Steel",SMEG,199.00,2100,"Home Appliances"
+P.H05.4005,"Robot Vacuum S8",ROBOROCK,849.00,430,"Home Appliances"
+P.K01.5001,"Kids Puffer Jacket","SEED HERITAGE",89.00,3100,"Children Wear"
+P.K02.5002,"Girls Party Dress",BONPOINT,135.00,1900,"Children Wear"
+P.K03.5003,"Boys Chino Set","COUNTRY ROAD KIDS",75.00,2500,"Children Wear"
+P.K04.5004,"Toddler Sneakers",BOBUX,95.00,2200,"Children Wear"
+P.M01.6001,"Merino Crew Neck","POLO RALPH LAUREN",195.00,1600,"Men Wear"
+P.M02.6002,"Slim Chino Navy","COUNTRY ROAD",129.00,2000,"Men Wear"
+P.M03.6003,"Oxford Shirt Blue","TOMMY HILFIGER",149.00,1700,"Men Wear"
+P.M04.6004,"Leather Belt Brown",BOSS,149.00,1300,"Men Wear"
+P.W01.1001,"Floral Wrap Dress","AJE STUDIO",189.00,2800,"Women Wear"
+P.W02.1002,"Linen Blazer Ivory","CAMILLA AND MARC",320.00,1950,"Women Wear"
+P.W03.1003,"High Waist Jeans",AGOLDE,295.00,3200,"Women Wear"
+P.W04.1004,"Silk Slip Skirt","RÉALISATION PAR",220.00,2100,"Women Wear"
+P.W05.1005,"Knit Cardigan Camel","COUNTRY ROAD",129.00,4100,"Women Wear"
+P.W06.1006,"Printed Maxi Skirt",ZIMMERMANN,490.00,980,"Women Wear"
+P.W07.1007,"Tailored Trousers","SCANLAN THEODORE",385.00,1200,"Women Wear"
+P.W08.1008,"Cotton Shirt White",WITCHERY,110.00,5200,"Women Wear"

@@ -1,0 +1,9 @@
+Camp_ID,Camp_Name,Start_Date,End_Date,Camp_Status,Category
+CAMP-2026-001100,"Back to School",2026-01-05,2026-02-01,Completed,Event
+CAMP-2026-003310,Valentine,2026-01-20,2026-02-14,Completed,Holiday
+CAMP-2026-004990,Easter,2026-03-01,2026-04-05,Completed,Event
+CAMP-2026-005869,"Mother Day",2026-03-15,2026-05-10,Active,Event
+CAMP-2026-005870,"Mother Day UGC",2026-04-20,2026-05-10,Active,UGC
+CAMP-2026-007720,"Winter Launch",2026-05-15,2026-06-15,Active,Event
+CAMP-2026-008810,"EOFY Sale",2026-05-01,2026-06-30,Active,Event
+CAMP-2026-012880,"New Year",2025-12-01,2026-01-07,Completed,Holiday
